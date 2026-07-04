@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Our Telegram Channel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(180deg,#0088cc,#0066ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:400px;
+    background:#fff;
+    border-radius:24px;
+    padding:30px 24px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#0088cc;
+    margin:0 auto 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    color:#fff;
+    box-shadow:0 10px 25px rgba(0,136,204,.35);
+}
+
+h1{
+    font-size:28px;
+    color:#222;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#666;
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.info{
+    background:#f5f9ff;
+    border-radius:16px;
+    padding:18px;
+    text-align:left;
+    margin-bottom:25px;
+}
+
+.info p{
+    font-size:15px;
+    color:#333;
+    margin:12px 0;
+}
+
+.join-btn{
+    display:block;
+    width:100%;
+    padding:16px;
+    background:#0088cc;
+    color:#fff;
+    text-decoration:none;
+    border-radius:14px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.join-btn:hover{
+    background:#0077b5;
+    transform:translateY(-2px);
+}
+
+.join-btn:active{
+    transform:scale(.98);
+}
+
+.members{
+    margin-top:20px;
+    color:#555;
+    font-size:15px;
+    font-weight:500;
+}
+
+.footer{
+    margin-top:15px;
+    color:#888;
+    font-size:13px;
+}
+
+@media (max-width:480px){
+
+.card{
+    padding:25px 18px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    font-size:38px;
+}
+
+h1{
+    font-size:24px;
+}
+
+.subtitle{
+    font-size:14px;
+}
+
+.join-btn{
+    font-size:17px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<div class="logo">✈️</div>
+
+<h1>Join Our Telegram Channel</h1>
+
+<p class="subtitle">
+Get Daily  Apps, Tech Updates,  and Exclusive Content for FREE.
+</p>
+
+<div class="info">
+
+<p>✅ Daily  app udates</p>
+
+<p>💰 Exclusive Tips & Tricks</p>
+
+
+
+<p>🔒 Trusted Community</p>
+
+<p>🚫 No Spam, Only Useful Content</p>
+
+</div>
+
+<a class="join-btn" href="https://t.me/httts773" target="_blank">
+🚀 Join Telegram Now
+</a>
+
+<div class="members">
+👥 Join Thousands of Members Today
+</div>
+
+<div class="footer">
+100% Free • Leave Anytime
+</div>
+
+</div>
+
+</body>
+</html>
